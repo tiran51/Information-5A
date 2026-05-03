@@ -22,12 +22,12 @@ args = "Start application"
 name = "Start application"
 author = "agent"
 
+[workflows.workflow.metadata]
+outputType = "vnc"
+
 [[workflows.workflow.tasks]]
 task = "shell.exec"
-args = "python Main.py"
-
-[workflows.workflow.metadata]
-outputType = "console"
+args = "python turtle-main.py"
 
 [deployment]
 deploymentTarget = "vm"
