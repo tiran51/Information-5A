@@ -1,10 +1,10 @@
-from turtle import
+from turtle import*
 
 delay(400)
 
 
 
-color("black",red")
+color("black","red")
 forward(50)
 begin_fill()
 right(120)

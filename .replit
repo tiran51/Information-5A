@@ -7,7 +7,7 @@ stack = "BEST_EFFORT_FALLBACK"
 channel = "stable-25_05"
 
 [workflows]
-runButton = "Project"
+runButton = "Exercise 30"
 
 [[workflows.workflow]]
 name = "Project"
@@ -22,12 +22,21 @@ args = "Start application"
 name = "Start application"
 author = "agent"
 
-[workflows.workflow.metadata]
-outputType = "vnc"
-
 [[workflows.workflow.tasks]]
 task = "shell.exec"
 args = "python turtle-main.py"
+
+[workflows.workflow.metadata]
+outputType = "vnc"
+
+[[workflows.workflow]]
+name = "Exercise 30"
+mode = "sequential"
+author = 54922811
+
+[[workflows.workflow.tasks]]
+task = "shell.exec"
+args = 'python exercise\ 30.py'
 
 [deployment]
 deploymentTarget = "vm"
